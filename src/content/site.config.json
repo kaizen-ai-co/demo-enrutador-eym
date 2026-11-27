@@ -1,0 +1,27 @@
+{
+  "name": "Enrutador Kaizen · EYM Transporte",
+  "url": "https://demo-enrutador-eym.kaizen.co",
+  "lang": "es-CO",
+  "locale": "es_CO",
+  "description": "Prototipo móvil y escritorio del Enrutador Kaizen para EYM Transporte con 32 paradas ficticias en 22 municipios de Cundinamarca y 5 vehículos.",
+  "ogImage": {
+    "src": "/og-default.png",
+    "alt": "Enrutador Kaizen para EYM Transporte sobre fondo de marca",
+    "width": 1200,
+    "height": 630
+  },
+  "logo": {
+    "src": "/favicon.svg",
+    "alt": "Kaizen",
+    "width": 32,
+    "height": 32
+  },
+  "fontStylesheet": "https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap",
+  "skipLinkLabel": "Saltar al contenido",
+  "menuLabel": "Menú",
+  "nav": [],
+  "footer": {
+    "text": "Prototipo preparado por Kaizen para EYM Transporte · Datos 100 % ficticios (Ley 1581).",
+    "links": []
+  }
+}

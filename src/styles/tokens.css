@@ -1,0 +1,63 @@
+/*
+ * Tokens Kaizen (kaizen-demos/packages/tema/tema.json + base EYM v1).
+ * ÚNICA fuente de color, tipografía, radios y sombras.
+ * Verifica contraste AA con `npm run contrast` (también corre en `npm run check`).
+ */
+:root {
+  --k-color-bg: #ffffff;
+  --k-color-surface: #f8fafc;
+  --k-color-stage: #e8edf5;
+  --k-color-fg: #0f172a;
+  --k-color-muted: #475569;
+  --k-color-border: #e2e8f0;
+  --k-color-primary: #1d4ed8;
+  --k-color-primary-fg: #ffffff;
+  --k-color-secondary: #eef2ff;
+  --k-color-secondary-fg: #1e1b4b;
+  --k-color-accent: #0f766e;
+  --k-color-accent-fg: #ffffff;
+  --k-color-focus: #2563eb;
+  --k-color-success: #157038;
+  --k-color-warning: #a1420b;
+  --k-color-danger: #b91c1c;
+
+  /* Estados obligatorios en demos */
+  --k-status-available: #157038;
+  --k-status-prototype: #8a5300;
+  --k-status-pending: #475569;
+
+  /* Colores de rutas por vehículo (5 vehículos) y mapa */
+  --k-route-1: #1d4ed8;
+  --k-route-2: #0f766e;
+  --k-route-3: #b45309;
+  --k-route-4: #7c3aed;
+  --k-route-5: #be123c;
+  --k-map-bg: #f1f5f9;
+  --k-map-line: #e2e8f0;
+
+  /* Superficies suaves de alertas (AA con texto de su tono) */
+  --k-alert-info-bg: #eef2ff;
+  --k-alert-info-border: #c7d2fe;
+  --k-alert-warn-bg: #fff7ed;
+  --k-alert-warn-border: #fed7aa;
+  --k-alert-ok-bg: #ecfdf3;
+  --k-alert-ok-border: #bbf7d0;
+  --k-alert-danger-bg: #fef2f2;
+  --k-alert-danger-border: #fecaca;
+
+  /* Tipografía: Inter (SIL OFL 1.1) con respaldo del sistema */
+  --k-font-body: "Inter", ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  --k-font-display: var(--k-font-body);
+  --k-text-base: 1rem;
+  --k-leading-body: 1.5;
+
+  /* Radios */
+  --k-radius-sm: 0.375rem;
+  --k-radius-md: 0.625rem;
+  --k-radius-lg: 1rem;
+  --k-radius-xl: 1.5rem;
+
+  /* Layout */
+  --k-container: 84rem;
+  --k-tap-min: 2.75rem; /* 44px */
+}

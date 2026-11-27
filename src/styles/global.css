@@ -1,0 +1,143 @@
+@import "tailwindcss";
+@import "leaflet/dist/leaflet.css";
+@import "./tokens.css";
+
+/* Puente tokens → utilidades de Tailwind. No agregues valores de marca aquí: van en tokens.css */
+@theme inline {
+  --color-bg: var(--k-color-bg);
+  --color-surface: var(--k-color-surface);
+  --color-stage: var(--k-color-stage);
+  --color-fg: var(--k-color-fg);
+  --color-muted: var(--k-color-muted);
+  --color-border: var(--k-color-border);
+  --color-primary: var(--k-color-primary);
+  --color-primary-fg: var(--k-color-primary-fg);
+  --color-secondary: var(--k-color-secondary);
+  --color-secondary-fg: var(--k-color-secondary-fg);
+  --color-accent: var(--k-color-accent);
+  --color-accent-fg: var(--k-color-accent-fg);
+  --color-focus: var(--k-color-focus);
+  --color-success: var(--k-color-success);
+  --color-warning: var(--k-color-warning);
+  --color-danger: var(--k-color-danger);
+  --color-status-available: var(--k-status-available);
+  --color-status-prototype: var(--k-status-prototype);
+  --color-status-pending: var(--k-status-pending);
+  --color-route-1: var(--k-route-1);
+  --color-route-2: var(--k-route-2);
+  --color-route-3: var(--k-route-3);
+  --color-route-4: var(--k-route-4);
+  --color-route-5: var(--k-route-5);
+  --color-map-bg: var(--k-map-bg);
+  --color-map-line: var(--k-map-line);
+  --color-alert-info-bg: var(--k-alert-info-bg);
+  --color-alert-info-border: var(--k-alert-info-border);
+  --color-alert-warn-bg: var(--k-alert-warn-bg);
+  --color-alert-warn-border: var(--k-alert-warn-border);
+  --color-alert-ok-bg: var(--k-alert-ok-bg);
+  --color-alert-ok-border: var(--k-alert-ok-border);
+  --color-alert-danger-bg: var(--k-alert-danger-bg);
+  --color-alert-danger-border: var(--k-alert-danger-border);
+
+  --color-background: var(--k-color-bg);
+  --color-foreground: var(--k-color-fg);
+  --color-primary-foreground: var(--k-color-primary-fg);
+  --color-secondary-foreground: var(--k-color-secondary-fg);
+  --color-accent-foreground: var(--k-color-accent-fg);
+  --color-muted-foreground: var(--k-color-muted);
+  --color-card: var(--k-color-bg);
+  --color-card-foreground: var(--k-color-fg);
+  --color-popover: var(--k-color-bg);
+  --color-popover-foreground: var(--k-color-fg);
+  --color-destructive: var(--k-color-danger);
+  --color-input: var(--k-color-border);
+  --color-ring: var(--k-color-focus);
+
+  --font-sans: var(--k-font-body);
+  --font-display: var(--k-font-display);
+
+  --radius-sm: var(--k-radius-sm);
+  --radius-md: var(--k-radius-md);
+  --radius-lg: var(--k-radius-lg);
+  --radius-xl: var(--k-radius-xl);
+
+  --container-site: var(--k-container);
+  --spacing-tap: var(--k-tap-min);
+}
+
+@layer base {
+  html,
+  body {
+    height: 100%;
+    background: var(--color-stage);
+    color: var(--color-fg);
+    font-family: var(--font-sans);
+    font-size: var(--k-text-base);
+    line-height: var(--k-leading-body);
+    -webkit-text-size-adjust: 100%;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  @media (max-width: 900px) {
+    html,
+    body {
+      background: var(--color-surface);
+    }
+  }
+
+  h1,
+  h2,
+  h3 {
+    font-family: var(--font-display);
+    line-height: 1.2;
+    text-wrap: balance;
+  }
+
+  /* Foco siempre visible (WCAG 2.4.7) */
+  :focus-visible {
+    outline: 3px solid var(--color-focus);
+    outline-offset: 2px;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+      animation-duration: 0.01ms !important;
+      transition-duration: 0.01ms !important;
+      scroll-behavior: auto !important;
+    }
+  }
+}
+
+.leaflet-container {
+  background: var(--k-map-bg);
+  font-family: var(--k-font-body);
+  color: var(--k-color-fg);
+}
+
+.kaizen-pin {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 9999px;
+  border: 2px solid var(--k-color-bg);
+  color: var(--k-color-primary-fg);
+  font-size: 0.7rem;
+  font-weight: 800;
+  box-shadow: 0 2px 6px color-mix(in srgb, var(--k-color-fg) 35%, transparent);
+}
+
+.kaizen-depot-pin {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: var(--k-radius-sm);
+  border: 2px solid var(--k-color-bg);
+  background: var(--k-color-fg);
+  color: var(--k-color-bg);
+  font-size: 0.65rem;
+  font-weight: 800;
+  padding: 0 0.3rem;
+  box-shadow: 0 2px 6px color-mix(in srgb, var(--k-color-fg) 35%, transparent);
+}

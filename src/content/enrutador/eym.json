@@ -1,0 +1,263 @@
+{
+  "title": "Enrutador Kaizen · Demo para EYM Transporte",
+  "description": "Prototipo móvil del Enrutador Kaizen para EYM Transporte con 32 paradas ficticias en 22 municipios de Cundinamarca y 5 vehículos.",
+  "statusLabels": {
+    "disponible": "Disponible",
+    "prototipo": "Prototipo",
+    "pendiente": "Pendiente"
+  },
+  "guia": {
+    "brand": "Kaizen",
+    "heading": "Enrutador para EYM Transporte",
+    "lead": "El flujo que ya conoce en su enrutador diario, en su propia app: más paradas, varios vehículos, restricciones de Cundinamarca y recálculo en la calle.",
+    "fictionalPill": "● Datos ficticios · prototipo para la reunión del 28/11",
+    "footerNote": "Las distancias se calculan en línea recta corregida por terreno; en la versión final se calculan sobre la vía real. Ningún dato es de clientes reales (Ley 1581).",
+    "showButton": "Mostrar",
+    "steps": [
+      {
+        "id": "cargar",
+        "title": "Cargar la planilla",
+        "detail": "Pegar direcciones una por línea o importar CSV/Excel sin límite de 20."
+      },
+      {
+        "id": "optimizar",
+        "title": "Optimizar las 5 rutas",
+        "detail": "Un clic, reparto por capacidad y sin límite de 20 paradas."
+      },
+      {
+        "id": "cierre",
+        "title": "Activar el cierre de Simijaca",
+        "detail": "Las rutas y horas de llegada se recalculan solas."
+      },
+      {
+        "id": "homonimos",
+        "title": "Municipios con el mismo nombre",
+        "detail": "La Vega y Granada se ubican solo dentro de Cundinamarca."
+      },
+      {
+        "id": "conductor",
+        "title": "El conductor reporta «cliente no está»",
+        "detail": "Se recalcula en vivo y se reprograma para más tarde."
+      },
+      {
+        "id": "offline",
+        "title": "Sin señal",
+        "detail": "Simule la pérdida de señal, marque una entrega y reconecte."
+      },
+      {
+        "id": "resumen",
+        "title": "Resumen y comparación",
+        "detail": "Km, horas de conducción y comparación antes vs. después."
+      },
+      {
+        "id": "aviso",
+        "title": "Llega un aviso oficial de movilidad",
+        "detail": "Derrumbe en Villeta–Guaduas: se aplica y la ruta cambia."
+      }
+    ]
+  },
+  "appHeader": {
+    "title": "Enrutador Kaizen",
+    "fictionalRibbon": "Demo con datos ficticios · Kaizen",
+    "alertsAria": "Avisos de movilidad",
+    "connectionTitle": "Simular pérdida de señal",
+    "online": "En línea",
+    "offline": "Sin señal",
+    "layoutDesktopBtn": "Escritorio",
+    "layoutMobileBtn": "Celular + Guía",
+    "guideToggleBtn": "Guía demo (8)",
+    "subtitles": {
+      "despacho": "EYM Transporte · Despacho del día",
+      "mapa": "Rutas optimizadas",
+      "conductor": "App del conductor",
+      "resumen": "Indicadores del día"
+    }
+  },
+  "tabs": {
+    "despacho": "Direcciones",
+    "mapa": "Rutas / Mapa",
+    "conductor": "Conductor",
+    "resumen": "Resumen"
+  },
+  "despacho": {
+    "heading": "Direcciones y paradas",
+    "sub": "Pegue las direcciones una por línea, añada una parada o importe la planilla.",
+    "pasteBtn": "＋ Pegar direcciones",
+    "addBtn": "＋ Añadir parada",
+    "importCsvBtn": "Importar Excel / CSV",
+    "restrictionsBtn": "⚑ Restricciones",
+    "kpiStops": "paradas",
+    "kpiGuides": "guías",
+    "kpiVehicles": "vehículos",
+    "unlimitedTag": "Sin límite de 20 paradas",
+    "fleetCapacityTag": "5 vehículos · 8 rutas · 45–65 guías/vehículo",
+    "stopsHeading": "Paradas",
+    "orderPlanilla": "· orden de la planilla",
+    "orderOptimized": "· orden optimizado por vehículo",
+    "loadExampleBtn": "Cargar ejemplo",
+    "emptyList": "Sin paradas. Toque «Cargar ejemplo» o «Pegar direcciones».",
+    "optimizeBtn": "Optimizar ruta",
+    "reoptimizeBtn": "Volver a optimizar",
+    "optimizingText": "Optimizando rutas…",
+    "homonymTitle": "Municipios con el mismo nombre",
+    "homonymNote": "El Enrutador solo busca direcciones dentro de Cundinamarca.",
+    "guidesSuffix": "guías"
+  },
+  "mapa": {
+    "heading": "Rutas en el mapa",
+    "svgAria": "Mapa de Cundinamarca con las rutas",
+    "filterAll": "Todas",
+    "schematicLabel": "Trazo esquemático",
+    "modePlan": "Planilla",
+    "modeOpt": "Optimizada",
+    "modeOsmToggle": "Mapa calles",
+    "modeSvgToggle": "Esquemático",
+    "sheetPlanTitle": "Así viene la planilla",
+    "sheetOptTitle": "Rutas optimizadas",
+    "notOptimizedTitle": "Aún no se ha optimizado",
+    "notOptimizedBody": "La línea punteada es el orden en que viene la planilla. Toque «Optimizar rutas» en Despacho.",
+    "optimizeNowBtn": "Optimizar ahora",
+    "stopsUnit": "paradas",
+    "guidesUnit": "guías",
+    "outOfWindowSuffix": "fuera de horario",
+    "returnToBase": "Regreso a base",
+    "tapVehicleHint": "Toque un vehículo arriba para ver el orden de paradas y la hora de llegada a cada una.",
+    "baseLabel": "Base Funza",
+    "bogotaLabel": "Bogotá",
+    "closureLabel": "Cierre",
+    "incidentLabel": "Novedad",
+    "legendBlueZone": "◌ Zona azul",
+    "legendTrucks": "◌ Camiones",
+    "legendClosed": "✕ Vía cerrada",
+    "osmNote": "Mapa base © OpenStreetMap contributors · Sin señal opera en modo esquemático."
+  },
+  "conductor": {
+    "heading": "Mi ruta",
+    "sub": "Así lo ve el conductor en su celular, con o sin señal.",
+    "offlineBanner": "Sin señal: la ruta sigue operando en el celular y los cambios quedan guardados para sincronizar.",
+    "noRoutesTitle": "Todavía no hay rutas",
+    "noRoutesBody": "El despacho debe optimizar primero. La ruta le llega al celular del conductor.",
+    "goToDispatchBtn": "Ir a Despacho",
+    "deliveriesUnit": "entregas",
+    "routeDoneTitle": "Ruta terminada",
+    "routeDoneBody": "Regreso a base estimado a las",
+    "nextStopLabel": "Próxima parada",
+    "etaLabel": "Llegada",
+    "distanceLabel": "Distancia",
+    "guidesLabel": "Guías",
+    "navButton": "Abrir navegación (Maps o Waze)",
+    "deliveredBtn": "✓ Entregado",
+    "absentBtn": "Cliente no está",
+    "changeAddressBtn": "Cambió la dirección",
+    "closedRoadBtn": "⚠ Reportar vía cerrada",
+    "nextStopsHeading": "Lo que sigue",
+    "returnEtaPrefix": "Regreso a base",
+    "retryChip": "Reintento"
+  },
+  "resumen": {
+    "heading": "Resumen del día",
+    "syncedSub": "Sincronizado con los conductores.",
+    "offlineSub": "Conductor sin señal: cambios pendientes por sincronizar.",
+    "optimizeFirstTitle": "Optimice primero",
+    "optimizeFirstBody": "Aquí verá la comparación entre la planilla y las rutas optimizadas.",
+    "goToDispatchBtn": "Ir a Despacho",
+    "kpiKm": "Kilómetros del día",
+    "kpiHours": "Horas de conducción",
+    "kpiLate": "Entregas fuera de horario",
+    "kpiDone": "Entregas hechas",
+    "reportedFromPhone": "reportadas desde el celular",
+    "perVehicleHeading": "Por vehículo",
+    "lightBarLegend": "barra clara = planilla",
+    "vsHeading": "Hoy vs. con el Enrutador",
+    "vsColFeature": "Criterio",
+    "vsColCurrent": "Enrutador gratis (uso actual)",
+    "vsColKaizen": "Enrutador Kaizen",
+    "vsFootnote": "Columna actual: según lo contado por EYM en la reunión del 25/11. *Integraciones sujetas a que cada sistema tenga API.",
+    "vsRows": [
+      ["Paradas por ruta", "Gratis solo por debajo de 20", "Sin límite"],
+      ["Varios vehículos a la vez", "Ruta por ruta", "5 vehículos, un clic"],
+      ["Cierres y zonas azules", "No los tiene en cuenta", "Los edita el despacho y el conductor"],
+      ["Horarios de atención", "—", "Ventanas por cliente"],
+      ["Recalcular en la calle", "No", "Novedades del conductor"],
+      ["Sin señal", "No", "Sigue y sincroniza"],
+      ["Avisos oficiales de movilidad", "No", "Llegan a la app y recalculan"],
+      ["Integración con lo que ya usa", "No tiene", "SIIGO, despachos, Chevystar/OnStar, SATRAC*"],
+      ["Dueño de la app", "Externo", "EYM"]
+    ],
+    "requestedHeading": "Lo que pidió EYM",
+    "requestedItems": [
+      {
+        "label": "Ordena solas las paradas por distancia, tiempo y dificultad (direcciones o lat/long)",
+        "status": "prototipo"
+      },
+      {
+        "label": "Solo Cundinamarca, sin confundir municipios con el mismo nombre",
+        "status": "prototipo"
+      },
+      {
+        "label": "Restricciones editables: cierres, zonas azules, camiones",
+        "status": "prototipo"
+      },
+      { "label": "Horarios de atención y ventanas de entrega", "status": "prototipo" },
+      {
+        "label": "Recalcula el mismo día: cliente no disponible, dirección redirigida, novedad",
+        "status": "prototipo"
+      },
+      {
+        "label": "Funciona sin señal y sincroniza, en celular y escritorio, con km y tiempo",
+        "status": "prototipo"
+      },
+      {
+        "label": "Avisos de movilidad de canales oficiales que llegan a la app",
+        "status": "prototipo"
+      },
+      { "label": "Conexión real con esos canales oficiales", "status": "pendiente" },
+      {
+        "label": "Integrar lo que ya usa (SIIGO, despachos, Chevystar/OnStar, SATRAC, combustible, mantenimiento)",
+        "status": "pendiente"
+      }
+    ],
+    "pendingHeading": "Qué falta para la versión final",
+    "pendingItems": [
+      "Distancias y tiempos sobre la vía real (hoy: línea recta corregida por terreno).",
+      "Integración con lo que ya usa EYM (sin rehacer su rastreo): SIIGO, despachos, Chevystar/OnStar, SATRAC, combustible y mantenimiento.",
+      "App instalable en celular y escritorio con sincronización en la nube.",
+      "Importar la planilla real de EYM en el formato que ya usan."
+    ]
+  },
+  "modales": {
+    "pasteTitle": "Pegar direcciones",
+    "pasteHelp": "Una por línea: Cliente | Dirección, Municipio | guías, o coordenadas lat, long. Solo se buscan municipios de Cundinamarca.",
+    "pasteLabel": "Direcciones",
+    "pasteSubmit": "Agregar al despacho",
+    "cancel": "Cancelar",
+    "done": "Listo",
+    "restrictionsTitle": "Restricciones de la vía",
+    "restrictionsHelp": "Las edita el despachador. Al activar una, las rutas se recalculan solas.",
+    "drawZoneBtn": "＋ Dibujar zona en el mapa",
+    "driverIncidentPrefix": "Novedad del conductor · ",
+    "driverIncidentDesc": "Desvío reportado desde la calle.",
+    "alertsTitle": "Avisos de movilidad",
+    "alertsHelp": "Avisos de cierres, derrumbes y restricciones tomados de canales oficiales. El Enrutador muestra a qué rutas afectan y las recalcula.",
+    "alertsEmpty": "Sin avisos por ahora. Toque «Simular aviso entrante».",
+    "simulateAlertBtn": "🔔 Simular aviso entrante",
+    "applyAlertBtn": "Aplicar a las rutas",
+    "appliedAlertChip": "✓ Aplicado a las rutas",
+    "noRouteImpactChip": "No afecta rutas de hoy",
+    "alertsFutureTitle": "En la versión final",
+    "alertsFutureBody": "Fuentes por confirmar: INVÍAS, Gobernación de Cundinamarca y Policía de Carreteras, según los datos que cada una publique.",
+    "newDirTitle": "Nueva dirección",
+    "newDirInputLabel": "Dirección",
+    "newDirMunLabel": "Municipio (Cundinamarca)",
+    "recalculateBtn": "Recalcular ruta",
+    "addTitle": "Añadir parada",
+    "addClientLabel": "Cliente (ficticio)",
+    "addClientPlaceholder": "Ej: Bodega Los Pinos (ficticio)",
+    "addAddressLabel": "Dirección o coordenadas (lat, long)",
+    "addAddressPlaceholder": "Ej: Cra 4 # 9-22",
+    "addMunLabel": "Municipio (Cundinamarca)",
+    "addGuidesLabel": "Guías",
+    "addSubmit": "Agregar parada",
+    "addError": "Completa el cliente y la dirección de la parada."
+  }
+}
